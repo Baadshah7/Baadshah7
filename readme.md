@@ -18,8 +18,6 @@
 ### 💻 Programming & Scripting
 - Python 🐍
 - Bash
-- Java
-- C++
 
 ### 🔐 Cybersecurity Tools
 - Kali Linux
