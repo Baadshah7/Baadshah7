@@ -5,12 +5,9 @@
 
 ## 👨‍💻 About Me
 
-🎓 IT Engineering Student  
-🛡️ Passionate about Cybersecurity & Cyber Forensics  
-🔍 Interested in Penetration Testing, Threat Analysis, and Digital Investigations  
-🚀 Actively learning and building skills in Ethical Hacking & Security Research  
-💡 Goal: To become a professional Cybersecurity Analyst  
-
+B.E. IT Student | Cybersecurity & AI Enthusiast 🔐
+Building security tools & intelligent applications
+Interested in Offensive Security & Digital Forensics
 ---
 
 ## ⚡ Skills & Tools
