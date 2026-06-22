@@ -1,4 +1,4 @@
-# Hi 👋, I'm Baadshah
+# Hi 👋, I'm Saad Shah
 
 ### 🛡️ Cybersecurity Enthusiast | Digital Forensics Learner | B.E. Information Technology Student
 
