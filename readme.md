@@ -1,80 +1,120 @@
-<h1 align="center">Hi 👋, I'm Baadshah</h1>
-<h3 align="center">Cybersecurity Enthusiast | Cyber Forensics Student | IT Engineer in Progress 🛡️</h3>
+# Hi 👋, I'm Baadshah
+
+### 🛡️ Cybersecurity Enthusiast | Digital Forensics Learner | B.E. Information Technology Student
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-B.E. IT Student | Cybersecurity & AI Enthusiast 🔐
-Building security tools & intelligent applications
-Interested in Offensive Security & Digital Forensics
----
+🔹 B.E. Information Technology Student
 
-## ⚡ Skills & Tools
+🔹 Passionate about Cybersecurity, Digital Forensics & AI
 
-### 💻 Programming & Scripting
-- Python 🐍
-- Bash
+🔹 Exploring Offensive Security, Vulnerability Assessment and Penetration Testing
 
-### 🔐 Cybersecurity Tools
-- Kali Linux
-- Nmap
-- Wireshark
-- Burp Suite
-- Metasploit
-- OSINT Tools
+🔹 Building security-focused tools and practical cybersecurity projects
 
-### 🌐 Other Technologies
-- Git & GitHub
-- Linux
-- Networking Fundamentals
-- Digital Forensics Basics
+🔹 Actively solving CTF challenges and working on hands-on labs
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Baadshah7&show_icons=true&theme=tokyonight" alt="stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Baadshah7&theme=tokyonight" alt="streak"/>
-</p>
+🔹 Always learning, experimenting and improving my technical skills
 
 ---
 
 ## 🎯 Current Focus
 
-- Cybersecurity Labs & Practice
-- Capture The Flag (CTF) Challenges 🏴‍☠️
-- Penetration Testing
-- Digital Forensics
-- Security Research
+* Penetration Testing
+* Web Application Security
+* Digital Forensics
+* Capture The Flag (CTF) Challenges
+* Security Research
+* Artificial Intelligence Applications in Cybersecurity
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming & Scripting
+
+* Python
+* Bash
+* SQL
+
+### 🔐 Cybersecurity
+
+* Kali Linux
+* Nmap
+* Wireshark
+* Burp Suite
+* Metasploit
+* OWASP Testing Methodologies
+* OSINT Techniques
+
+### 🌐 Networking & Systems
+
+* TCP/IP
+* DNS
+* HTTP/HTTPS
+* Linux Administration
+* Active Directory Fundamentals
+
+### ⚙️ Tools & Platforms
+
+* Git
+* GitHub
+* VirtualBox
+* VMware
+* Docker (Learning)
 
 ---
 
 ## 📂 Featured Projects
 
-🔹 Cybersecurity Labs  
-🔹 CTF Writeups  
-🔹 Security Tools Scripts  
-🔹 Networking Projects  
+### 🔹 Cybersecurity Portfolio
 
-*(More coming soon...)*
+Collection of security projects, assessments and learning resources.
 
----
+### 🔹 CTF Writeups
 
-## 🌐 Connect With Me
+Documented solutions and methodologies used during Capture The Flag challenges.
 
-- GitHub: https://github.com/Baadshah7
+### 🔹 Security Automation Scripts
 
----
+Python and Bash scripts developed to automate security-related tasks.
 
-## 🧠 Quote I Believe In
+### 🔹 Networking Projects
 
-> "Security is not a product, it's a process." 🔐
+Hands-on networking and system administration projects.
 
 ---
 
-⭐ From [Baadshah7](https://github.com/Baadshah7)
+## 📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Baadshah7&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Baadshah7&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baadshah7&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+
+---
+
+## 🌍 Connect With Me
+
+* GitHub: https://github.com/Baadshah7
+
+---
+
+## 💡 Philosophy
+
+> "Security is not a product, it's a process."
+
+> "Learn. Build. Break. Secure. Repeat."
+
+---
+
+### ⭐ Thanks for visiting my profile!
